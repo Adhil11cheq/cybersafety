@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cyber Safety for Teens – Vision 2030</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    /* 🌈 Global Styles */
+    body {
+      font-family: "Poppins", Arial, sans-serif;
+      background: linear-gradient(135deg, #e0f7fa, #ffffff);
+      margin: 0;
+      padding: 0;
+      color: #222;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: linear-gradient(to right, #009688, #004d40);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+      animation: fadeIn 2s ease-in;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    header h1 {
+      font-size: 42px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      animation: textGlow 2s infinite alternate;
+    }
+
+    header p {
+      font-size: 18px;
+      margin-top: 10px;
+      opacity: 0.9;
+    }
+
+    @keyframes textGlow {
+      from { text-shadow: 0 0 10px #fff, 0 0 20px #a7ffeb; }
+      to { text-shadow: 0 0 20px #b2dfdb, 0 0 40px #e0f7fa; }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* 🧭 Section Styles */
+    section {
+      padding: 30px;
+      margin: 30px auto;
+      max-width: 900px;
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 25px rgba(0,0,0,0.08);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    section:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+    }
+
+    h2 {
+      color: #00796b;
+      border-left: 6px solid #004d40;
+      padding-left: 10px;
+      margin-bottom: 15px;
+    }
+
+    p, li {
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    ul {
+      margin-left: 30px;
+    }
+
+    /* 🧠 Quiz Section */
+    .quiz {
+      background-color: #e8f5e9;
+      border-left: 8px solid #4caf50;
+      padding: 25px;
+      border-radius: 12px;
+      text-align: left;
+    }
+
+    .quiz h2 {
+      color: #2e7d32;
+    }
+
+    .quiz button {
+      background-color: #00796b;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      margin: 8px;
+      transition: 0.3s;
+    }
+
+    .quiz button:hover {
+      background-color: #004d40;
+      transform: scale(1.05);
+    }
+
+    .quiz button:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+
+    .feedback {
+      font-weight: bold;
+      margin-top: 10px;
+      display: none;
+      font-size: 17px;
+    }
+
+    .correct {
+      background-color: #c8e6c9;
+      border-radius: 8px;
+      padding: 8px;
+    }
+
+    .incorrect {
+      background-color: #ffcdd2;
+      border-radius: 8px;
+      padding: 8px;
+    }
+
+    footer {
+      background-color: #004d40;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      margin-top: 40px;
+      box-shadow: 0 -4px 10px rgba(0,0,0,0.2);
+    }
+
+    footer p {
+      margin: 0;
+      font-size: 15px;
+      letter-spacing: 0.5px;
+    }
+
+    /* ✨ Smooth animations */
+    .fade {
+      animation: fadeInUp 0.8s ease;
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🌐 Cyber Safety for Teens 🌐</h1>
+  <p>Building a Safe Digital Future – UAE Vision 2030 🇦🇪</p>
+</header>
+
+<section class="fade">
+  <h2>Introduction</h2>
+  <p>
+    Welcome to <strong>Cyber Safety for Teens</strong>! This website is created for Technovista 2030 – WebWeavers Challenge.  
+    Our mission is to help students become smart, responsible, and safe internet users as we move toward <strong>UAE Vision 2030</strong>.  
+    The internet is powerful, but to use it safely, we need awareness, empathy, and responsibility.  
+    Learn how to be a true <strong>Cyber Hero</strong> through the tips and quiz below! 🌟
+  </p>
+</section>
+
+<section class="fade">
+  <h2>What is Cyber Safety?</h2>
+  <p>
+    Cyber Safety means staying secure while using technology. It’s about keeping your data private, protecting passwords, and avoiding scams.  
+    Being cyber safe helps create a kinder, more responsible digital world where everyone feels respected and safe.
+  </p>
+</section>
+
+<section class="fade">
+  <h2>Common Online Dangers</h2>
+  <ul>
+    <li>💬 <strong>Cyberbullying:</strong> Using technology to hurt or embarrass others.</li>
+    <li>💰 <strong>Online Scams:</strong> Tricking people into giving money or personal info.</li>
+    <li>🎭 <strong>Fake Accounts:</strong> Pretending to be someone else for harm or deceit.</li>
+    <li>✉️ <strong>Phishing:</strong> Fake messages that steal passwords or data.</li>
+    <li>💻 <strong>Malware:</strong> Harmful software that damages devices or steals info.</li>
+  </ul>
+</section>
+
+<section class="fade">
+  <h2>Universal Safety Tips</h2>
+  <ul>
+    <li>🧠 Think before posting — once online, it’s hard to erase.</li>
+    <li>🔐 Use strong passwords with symbols, numbers, and capital letters.</li>
+    <li>🚫 Never click suspicious links or attachments.</li>
+    <li>💬 Tell a trusted adult if something online feels wrong.</li>
+    <li>🤝 Be kind and respectful in all your online interactions.</li>
+    <li>📵 Keep personal details (like location or school) private.</li>
+  </ul>
+</section>
+
+<section class="quiz fade">
+  <h2>🎯 Cyber Safety Quiz</h2>
+  <p>Test your knowledge and see how cyber-smart you are!</p>
+
+  <div id="quiz">
+    <div class="question">
+      <p>1️⃣ You should share your password with your best friend.</p>
+      <button onclick="showFeedback(this, false)">True</button>
+      <button onclick="showFeedback(this, true)">False</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="question">
+      <p>2️⃣ What should you do if a stranger messages you online?</p>
+      <button onclick="showFeedback(this, false)">Chat with them</button>
+      <button onclick="showFeedback(this, true)">Ignore or report them</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="question">
+      <p>3️⃣ Which is the strongest password?</p>
+      <button onclick="showFeedback(this, false)">adhil123</button>
+      <button onclick="showFeedback(this, true)">Adh!l_2030#</button>
+      <p class="feedback"></p>
+    </div>
+
+    <div class="question">
+      <p>4️⃣ What’s the right step if you see cyberbullying?</p>
+      <button onclick="showFeedback(this, false)">Ignore it</button>
+      <button onclick="showFeedback(this, true)">Report to an adult</button>
+      <p class="feedback"></p>
+    </div>
+  </div>
+</section>
+
+<section class="fade">
+  <h2>End of Session – Vision 2030</h2>
+  <p>
+    Cyber safety is everyone’s responsibility.  
+    As we move toward <strong>UAE Vision 2030</strong>, let’s ensure that the digital future is safe, smart, and compassionate.  
+    Remember: every click counts — choose safety, choose kindness, and be a <strong>Cyber Hero!</strong> 💻🛡️
+  </p>
+</section>
+
+<footer>
+  <p>© 2025 Cyber Safety for Teens | Technovista WebWeavers Challenge</p>
+</footer>
+
+<script>
+  function showFeedback(button, isCorrect) {
+    const question = button.closest(".question");
+    const feedback = question.querySelector(".feedback");
+    const buttons = question.querySelectorAll("button");
+
+    // Disable all buttons
+    buttons.forEach(btn => btn.disabled = true);
+
+    // Display feedback
+    feedback.style.display = "block";
+    feedback.style.marginTop = "10px";
+    feedback.style.padding = "8px";
+    feedback.style.borderRadius = "8px";
+
+    if (isCorrect) {
+      feedback.textContent = "✅ Excellent! That’s correct!";
+      feedback.style.color = "#2e7d32";
+      feedback.classList.add("correct");
+    } else {
+      feedback.textContent = "❌ Oops! Try to remember cyber safety rules!";
+      feedback.style.color = "#c62828";
+      feedback.classList.add("incorrect");
+    }
+  }
+</script>
+
+</body>
+</html>
